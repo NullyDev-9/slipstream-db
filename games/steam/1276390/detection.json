@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "gameId": "steam:1276390",
+  "steamAppId": "1276390",
+  "recognizedExecutables": ["btdb2_game", "btdb2_game.exe"],
+  "macOSBundleIdentifiers": ["com.ninjakiwi.bloonstdbattles2"],
+  "evidence": [
+    "Steam appmanifest appid 1276390 and buildid 27036217 were present.",
+    "The installed macOS bundle identifier and executable name matched the entry."
+  ],
+  "lastVerified": "2026-12-28"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/NullyDev-9/slipstream-db/blob/main/schemas/optimization.schema.json",
+  "title": "Slipstream game optimization information",
+  "description": "Capabilities are descriptive hints. Native code owns permissions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "gameId", "capabilities", "strategies", "limitations", "evidence"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "gameId": {"type": "string", "maxLength": 160},
+    "capabilities": {"type": "object", "additionalProperties": false, "required": ["discovery", "engineDetection", "configurationDiscovery", "configurationRead", "configurationWrite", "performanceCapture", "adaptiveOptimization", "backupRestore"], "properties": {"discovery": {"type": "boolean"}, "engineDetection": {"type": "boolean"}, "configurationDiscovery": {"type": "boolean"}, "configurationRead": {"type": "boolean"}, "configurationWrite": {"type": "boolean"}, "performanceCapture": {"type": "boolean"}, "adaptiveOptimization": {"type": "boolean"}, "backupRestore": {"type": "boolean"}}},
+    "strategies": {"type": "array", "maxItems": 128, "items": {"type": "object", "additionalProperties": false, "required": ["id", "summary", "verification", "settingKeys", "condition", "tradeoff"], "properties": {"id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"}, "summary": {"type": "string", "minLength": 1, "maxLength": 500}, "verification": {"enum": ["verified", "reported", "unverified"]}, "settingKeys": {"type": "array", "maxItems": 32, "items": {"type": "string", "pattern": "^[A-Za-z0-9_.-]{1,128}$"}}, "condition": {"type": "string", "maxLength": 500}, "tradeoff": {"type": "string", "maxLength": 500}}}},
+    "limitations": {"type": "array", "maxItems": 64, "items": {"type": "string", "maxLength": 500}},
+    "evidence": {"type": "array", "maxItems": 32, "items": {"type": "string", "maxLength": 1000}}
+  }
+}

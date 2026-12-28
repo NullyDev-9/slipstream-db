@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "gameId": "steam:1276390",
+  "capabilities": {
+    "discovery": true,
+    "engineDetection": true,
+    "configurationDiscovery": true,
+    "configurationRead": false,
+    "configurationWrite": false,
+    "performanceCapture": false,
+    "adaptiveOptimization": false,
+    "backupRestore": false
+  },
+  "strategies": [],
+  "limitations": [
+    "No editable graphics settings are verified.",
+    "No game-specific performance capture is available.",
+    "Capabilities in this file are descriptive only. Native code must independently authorize every operation."
+  ],
+  "evidence": ["No verified setting keys or performance results were found during the read-only installation review."]
+}

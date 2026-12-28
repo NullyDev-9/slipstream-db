@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1422450",
+  "name": "Deadlock",
+  "identifiers": {
+    "steamAppId": "1422450",
+    "bundleIdentifiers": []
+  },
+  "launchers": [
+    "steam"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "executables": [
+    {
+      "name": "deadlock.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "citadel.exe",
+      "platform": "windows"
+    }
+  ],
+  "engine": {
+    "id": "source2",
+    "name": "Source 2",
+    "confidence": "verified",
+    "evidence": [
+      "SteamDB lists Source 2 as Deadlock's engine. The entry does not authorize any edit."
+    ]
+  },
+  "configuration": {
+    "locations": [
+      "Steam game configuration resolved by Slipstream's native Deadlock adapter"
+    ],
+    "formats": [
+      "keyvalues",
+      "ini"
+    ],
+    "settings": [
+      {
+        "key": "r_citadel_shadow_quality",
+        "concept": "shadow-quality",
+        "acceptedValues": [
+          "0"
+        ],
+        "verification": "verified",
+        "notes": "Value appears in the existing bundled low and balanced profile allowlist. This is not a complete range declaration."
+      },
+      {
+        "key": "r_citadel_ssao_quality",
+        "concept": "ambient-occlusion",
+        "acceptedValues": [
+          "0"
+        ],
+        "verification": "verified",
+        "notes": "Value appears in the existing bundled low and balanced profile allowlist. This is not a complete range declaration."
+      },
+      {
+        "key": "r_texturefilteringquality",
+        "concept": "texture-quality",
+        "acceptedValues": [
+          "0"
+        ],
+        "verification": "verified",
+        "notes": "Value appears in the existing bundled low profile allowlist. This is not a complete range declaration."
+      }
+    ],
+    "knownConflicts": [
+      "Saved video.txt edits and gameinfo.gi profile edits use separate native flows and separate restore handling."
+    ]
+  },
+  "verification": {
+    "status": "partial",
+    "testedBuilds": [],
+    "lastVerified": "2026-12-28",
+    "evidence": [
+      {
+        "kind": "project-source",
+        "summary": "Slipstream's current source includes separate Deadlock discovery, allowlisted gameinfo.gi profile editing, video settings editing, backup and Restore paths."
+      },
+      {
+        "kind": "third-party-catalog",
+        "summary": "SteamDB identifies the game engine as Source 2.",
+        "url": "https://steamdb.info/app/1422450/"
+      }
+    ],
+    "limitations": [
+      "No current native game build was tested as part of this database entry.",
+      "The native adapter, not this entry, is authoritative for file paths, keys, values, backups, Restore, and process checks."
+    ]
+  }
+}

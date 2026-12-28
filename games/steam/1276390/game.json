@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "steam:1276390",
+  "name": "Bloons TD Battles 2",
+  "identifiers": {
+    "steamAppId": "1276390",
+    "bundleIdentifiers": ["com.ninjakiwi.bloonstdbattles2"]
+  },
+  "launchers": ["steam", "macos-app"],
+  "platforms": ["macos", "windows"],
+  "executables": [
+    {"name": "btdb2_game", "platform": "macos"},
+    {"name": "btdb2_game.exe", "platform": "windows"}
+  ],
+  "engine": {
+    "id": null,
+    "name": "Unknown",
+    "confidence": "unknown",
+    "evidence": [
+      "The inspected macOS app contains a native Mach-O executable, project.b2proj, and .jet asset bundles. These identify the package format but do not identify the engine.",
+      "No identifying Unity or Unreal runtime markers were present in the inspected app bundle. Absence of those markers does not identify another engine."
+    ]
+  },
+  "configuration": {
+    "locations": [],
+    "formats": [],
+    "settings": [],
+    "knownConflicts": []
+  },
+  "verification": {
+    "status": "partial",
+    "testedBuilds": [
+      {"platform": "macos", "build": "27036217", "date": "2026-12-28"}
+    ],
+    "lastVerified": "2026-12-28",
+    "evidence": [
+      {"kind": "local-inspection", "summary": "Steam app manifest identified app 1276390, build 27036217, and installation name Bloons TD Battles 2. The bundled app reports com.ninjakiwi.bloonstdbattles2 and executable btdb2_game. Inspection was read-only."},
+      {"kind": "official-source", "summary": "Steam lists Bloons TD Battles 2 for macOS and Windows.", "url": "https://store.steampowered.com/app/1276390/"}
+    ],
+    "limitations": [
+      "No standalone graphics configuration file or graphics setting mapping was verified in the inspected installation or game-specific macOS preference locations.",
+      "The game was not launched. In-game graphics controls and preference storage remain unverified.",
+      "No per-game capture adapter or measured performance result is verified.",
+      "The proprietary project and asset bundle formats were not parsed."
+    ]
+  }
+}

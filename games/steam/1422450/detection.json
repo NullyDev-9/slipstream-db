@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "gameId": "steam:1422450",
+  "steamAppId": "1422450",
+  "recognizedExecutables": ["deadlock.exe", "citadel.exe"],
+  "macOSBundleIdentifiers": [],
+  "evidence": ["Executable names are present in Slipstream's current native Deadlock resolver and process checks."],
+  "lastVerified": "2026-12-28"
+}

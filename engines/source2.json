@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "source2",
+  "name": "Source 2",
+  "confidence": "verified",
+  "indicators": ["Deadlock's Source 2 classification is listed by SteamDB."],
+  "evidence": [
+    {"kind": "third-party-catalog", "summary": "SteamDB lists Source 2 as Deadlock's engine.", "url": "https://steamdb.info/app/1422450/"}
+  ],
+  "limitations": ["Engine recognition does not prove that a particular graphics setting is supported."]
+}

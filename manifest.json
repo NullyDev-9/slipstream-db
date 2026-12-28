@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "databaseVersion": "0.1.0",
+  "updatedAt": "2026-12-28",
+  "games": [
+    {
+      "id": "steam:1276390",
+      "path": "games/steam/1276390/game.json",
+      "detectionPath": "games/steam/1276390/detection.json",
+      "optimizationPath": "games/steam/1276390/optimization.json",
+      "sha256": {
+        "game": "37beca469f925ca0c078b3b2c1b8bb7e317d1e60c153bcea580072d03ccaeb83",
+        "detection": "8a32492f6af74e7ada54f9f56d93f1e6057693b037b4f08d02724ed9e3dd284a",
+        "optimization": "5c6595b70ec46f9f37f126053049a7832cf4a1778ae5ceed544f21749aba7269"
+      }
+    },
+    {
+      "id": "steam:1422450",
+      "path": "games/steam/1422450/game.json",
+      "detectionPath": "games/steam/1422450/detection.json",
+      "optimizationPath": "games/steam/1422450/optimization.json",
+      "sha256": {
+        "game": "02b42022a95390b8e463924edae82b54f0df0322d3b140528aed407cd009c66a",
+        "detection": "379b06ff86ff3f9cecce44b94f3ef06fb4d3429afd3dbbfd0b6a8da5902193db",
+        "optimization": "5527984d56bc6401ee6d29d695aa6a7afe9f4c72df2b57bfed7b21d34ade8cee"
+      }
+    }
+  ],
+  "engines": [
+    "engines/source2.json"
+  ],
+  "engineSha256": {
+    "engines/source2.json": "b91722a81aeb92e06026783666a9739e3d990b5ecd1dfa8af5a46d203c900767"
+  }
+}

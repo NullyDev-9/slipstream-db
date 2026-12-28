@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/NullyDev-9/slipstream-db/blob/main/schemas/manifest.schema.json",
+  "title": "Slipstream database manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "databaseVersion",
+    "updatedAt",
+    "games",
+    "engines",
+    "engineSha256"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "databaseVersion": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,8})\\.(0|[1-9][0-9]{0,8})\\.(0|[1-9][0-9]{0,8})$"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "games": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "path",
+          "detectionPath",
+          "optimizationPath",
+          "sha256"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^games/[a-z0-9-]+/[0-9]{1,12}/game\\.json$"
+          },
+          "detectionPath": {
+            "type": "string",
+            "pattern": "^games/[a-z0-9-]+/[0-9]{1,12}/detection\\.json$"
+          },
+          "optimizationPath": {
+            "type": "string",
+            "pattern": "^games/[a-z0-9-]+/[0-9]{1,12}/optimization\\.json$"
+          },
+          "sha256": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "game",
+              "detection",
+              "optimization"
+            ],
+            "properties": {
+              "game": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "detection": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "optimization": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          }
+        }
+      }
+    },
+    "engines": {
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+        "type": "string",
+        "pattern": "^engines/[a-z0-9-]+\\.json$"
+      }
+    },
+    "engineSha256": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^engines/[a-z0-9-]+\\.json$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    }
+  }
+}
