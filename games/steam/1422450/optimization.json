@@ -16,10 +16,19 @@
       "id": "existing-adaptive-profile",
       "summary": "Use Slipstream's existing evidence-gated Adaptive flow and its native allowlisted settings.",
       "verification": "verified",
-      "settingKeys": ["r_citadel_shadow_quality", "r_citadel_ssao_quality", "r_texturefilteringquality"],
+      "settingKeys": [
+        "r_citadel_shadow_quality",
+        "r_citadel_ssao_quality",
+        "r_texturefilteringquality"
+      ],
       "condition": "A complete, comparable Deadlock capture indicates a supported setting change may help.",
       "tradeoff": "Review each exact change. No gain is assumed; preserve resolution and render scale."
     }
   ],
-  "limitations": ["Database capability declarations are descriptive and never grant native file-write permission."]
+  "limitations": [
+    "Database capability declarations are descriptive and never grant native file-write permission."
+  ],
+  "evidence": [
+    "Slipstream's current native Deadlock adapter provides independent preview, configuration write, performance capture, backup and Restore flows."
+  ]
 }
